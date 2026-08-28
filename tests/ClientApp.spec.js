@@ -106,17 +106,8 @@ test('@WEB Full order test', async({page})=>
 
         
 
-
-
-
-        
-
-
-
-
-       
-
-       //await page.pause()
+//await page.pause()
+// new comment added at the bottom
        
        
 
